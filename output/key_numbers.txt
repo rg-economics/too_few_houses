@@ -1,0 +1,17 @@
+X firm share 2020: UK 23.3% (rank 18 of 18, highest first); Germany 54.2% (rank 2 of 18); median 38.1%
+X firm share 2020: Switzerland 23.7%, Norway 29.1%, Sweden 33.0%, Japan 68.8%
+C1 Germany 2020 share to firms 54.2% (to households 45.8%; mortgage-secured share of all loans 53.5%)
+C1 UK 2020 share to firms 23.3% (to households 76.7%; mortgage-secured share of all loans 67.5%)
+C1 UK share to firms 1970 43.3%; 1976 (after the 1975 break) 37.8%
+C1 Germany 1970 share to firms 57.2%
+C1 UK bank credit to firms 12.6% of GDP (1970) -> 21.3% (2020); to households 16.5% -> 70.1%; Germany to firms 48.2% (2020)
+C1 smallest Germany-UK gap in share to firms since 1975: 19.0 percentage points (1976)
+C1 other economies drawn: 16; highest 2020 Japan 68.8%
+C2 Germany households 2020 40.7% of GDP
+C2 Germany firms 2020 48.2% of GDP
+C2 UK households 2020 70.1% of GDP
+C2 UK firms 2020 21.3% of GDP
+C2 Germany households 1970 25.3% of GDP
+C5 peak 2019-20 248,591; 2021-22 234,462; 2022-23 234,292; 2023-24 221,409; 2024-25 208,824; 2025-26 203,688
+C6 Datta & Kulka Fig 27: gap (2014) densification 50%, urban ext 28%, small town 16%, rural 6%; builds (2010-20) 29%, 40%, 19%, 12%
+C7 England price to earnings ratio 1997 3.54; 2002 5.12; peak 9.06 (2021); 2025 7.63
